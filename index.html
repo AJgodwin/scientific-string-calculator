@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scientific & String Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="calcContainer">
+  <div id="displayArea">
+    <div id="historyLine"></div>
+    <div id="mainResultLine">0</div>
+  </div>
+
+  <div class="mode-row">
+    <button id="mathBtn" class="mode-btn active-math">Math</button>
+    <button id="stringBtn" class="mode-btn">String</button>
+    <button id="radDegBtn">DEG</button>
+  </div>
+
+  <div id="stringInputsArea" style="display: none;">
+    <input type="text" id="strMain" placeholder="Primary String">
+    <div class="input-row">
+      <input type="text" id="strSec" placeholder="Secondary String">
+      <input type="text" id="strIndex" placeholder="Idx/Replace" style="width: 120px;">
+    </div>
+  </div>
+
+  <div id="keypad"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
